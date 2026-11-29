@@ -17,8 +17,6 @@ The scope and depth of each report depend on the question and the available evid
 
 The project uses AI-agent orchestration, a language model, web research and document retrieval, Python-based analysis, and Markdown/PDF reporting. Its technology includes CrewAI, MCP, Tavily, and the OpenAI API.
 
-This overview intentionally omits implementation, configuration, and setup details.
-
 ## Research process
 
 Reports follow a general evidence-first process:
