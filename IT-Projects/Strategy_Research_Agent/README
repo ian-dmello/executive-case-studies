@@ -16,8 +16,6 @@ The research workflow uses:
 - **Python** for workflow support and selected calculations
 - **Markdown and PDF tools** to prepare the final report
 
-This README intentionally describes the technology at a general level and does not document the agent’s internal configuration or setup.
-
 ## Research process
 
 1. Frame the business-strategy question.
