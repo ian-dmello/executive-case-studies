@@ -1,7 +1,3 @@
-Yes. This draft reveals enough implementation detail to make reproducing the agent easier. I’d remove the exact tool names and functions, retrieval limits, model/API configuration, financial-input schema, setup instructions, environment-file details, and roadmap items that describe the implementation. Keep the broad technology stack and research stages.
-
-Here’s a safer GitHub-ready version:
-
 # India Equity Research
 
 A personal project exploring how AI can support research on Indian listed companies, industries, and sectors. The accompanying reports combine publicly available evidence with financial and strategic analysis.
